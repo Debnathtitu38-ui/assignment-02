@@ -1,0 +1,291 @@
+ *{
+  padding:0;
+  margin:0;
+ }
+
+ .width-margin {
+    max-width: 1200px;
+    margin: auto;
+}
+ 
+ nav{
+    max-width: 1200px;
+    padding: 1rem 5%;
+    background-color: white;
+    border-bottom: 1px solid  rgba(red, green, blue, alpha) ;
+    backdrop-filter: blur(20px);
+    margin:auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+ .navItems{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 2rem;
+ }
+
+ .navItems li{
+    list-style: none;
+ }
+
+ .navItems li a{
+    position:relative;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: 575757;
+    transition: 0.3s;
+
+ }
+  .navItems li a:hover{
+    color: rgb(85, 121, 121);
+    text-shadow: 0 0 10px  rgb(184, 240, 240) ;
+  }
+
+  .btns{
+    display: flex;
+  }
+
+  .btn{
+    padding: 0.5rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1rem;
+    background: rgb(100, 90, 244); 
+    box-shadow: 0 0 15px rgb(184, 240, 240);
+    border: none;
+    cursor: pointer;
+     
+  }
+
+   .banner{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    min-height: 100vh ;
+    background-image: url("./banner.jpg");
+    padding: 2rem;
+   }
+ 
+   
+   .banner-text{
+    color:white;
+    text-align: center;
+    max-width: 700px;
+    width: 100%;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   }
+   .banner-text h1{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+   }
+
+   .banner-text .btn{
+    margin-top: 1.5rem;
+    align-self: center;
+   }
+
+   .speakers{
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+    justify-content: space-between;
+     
+   }
+   .speakers h2{
+    font-size: 3rem;
+    margin-top: 1rem;
+   }
+   .speaker-cards{
+    align-items: center;
+     margin-top: 2rem;
+     display: grid;
+     grid-template-columns: repeat(2,1fr);
+     justify-content: space-between;
+     gap: 2rem;
+     scroll-behavior: smooth;
+     ;
+      
+   }
+   .speaker-card{
+    max-width: 1200px;
+    text-align: left;
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(184, 240, 240);
+    
+     
+   }
+   .speaker-card img{
+    width: 100%;
+    border-radius: 10px;
+   }
+
+   .speaker-card h5{
+    color:blue;
+   }
+
+   .pricing{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+   }
+
+   .pricing h1{
+    font-size: 48px;
+    margin-bottom: 10px;
+   }
+
+   .pricing .subtitle{
+    color: #777;
+    margin-bottom: 50px;
+   }
+
+   .pricing .pricing-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: nowrap;
+   }
+
+   .pricing .card{
+    background: #fff;
+    width: 100%;
+    max-width: 340px;
+    border-radius: 15px;
+    padding: 35px;
+    border: 1px solid #ddd;
+    text-align: left;
+   }
+
+   .pricing .featured{
+    background: #111827;
+    color: #fff;
+   }
+
+   .pricing .plan{
+    color: #888;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+   }
+
+   .pricing .featured .plan{
+    color: #8ab4ff;
+   }
+
+   .pricing .card h2{
+    font-size: 52px;
+    margin: 10px 0;
+   }
+
+   .pricing .person{
+    color: #888;
+    margin-bottom: 25px;
+   }
+
+   .pricing .featured .person{
+    color: #bbb;
+   }
+
+   .pricing ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+   }
+
+   .pricing ul li{
+    margin: 15px 0;
+    position: relative;
+    padding-left: 22px;
+   }
+
+   .pricing ul li::before{
+    content: "•";
+    color: #2f6bff;
+    position: absolute;
+    left: 0;
+   }
+
+   .pricing .card button{
+    width: 100%;
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #2f6bff;
+    background: #fff;
+    color: #2f6bff;
+    font-size: 16px;
+    cursor: pointer;
+   }
+
+   .pricing .card button:hover{
+    background: #2f6bff;
+    color: #fff;
+   }
+
+   .pricing .featured button{
+    background: #2563eb;
+    color: #fff;
+    border: none;
+   }
+
+   .pricing .featured button:hover{
+    background: #1d4ed8;
+   }
+
+   @media (max-width: 1000px) {
+    .pricing .pricing-container{
+      flex-direction: column;
+      align-items: center;
+    }
+   }
+   
+   /* ===== Empty CTA Section ===== */
+
+.empty-section{
+    width:100%;
+    min-height:600px;
+    background:#f8f8fc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    border: 3px dotted #2563eb;
+    box-sizing: border-box;
+}
+
+.empty-content{
+    text-align:center;
+}
+
+.empty-content h2{
+    font-size:64px;
+    font-weight:800;
+    color:#5b2cff;
+    margin-bottom:15px;
+    line-height:1.1;
+}
+
+.empty-content p{
+    font-size:32px;
+    font-weight:500;
+    color:#6d6d6d;
+}
